@@ -60,7 +60,9 @@ The Arduino reads the sensor values and sends appropriate control signals to the
 ## Preview
 <img width="1600" height="1422" alt="car" src="https://github.com/user-attachments/assets/6a9fdae6-f782-4c06-be18-cbeab22a9f69" />
 
-##PCB Layout
+<h2>PCB Layout</h2>
+
+
 <img width="788" height="496" alt="Screenshot 2026-12-08 062750" src="https://github.com/user-attachments/assets/1daebb38-819f-41f0-b693-53bc67819aaa" />
 
 
