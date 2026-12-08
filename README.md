@@ -65,4 +65,5 @@ The Arduino reads the sensor values and sends appropriate control signals to the
 
 <img width="788" height="496" alt="Screenshot 2026-12-08 062750" src="https://github.com/user-attachments/assets/1daebb38-819f-41f0-b693-53bc67819aaa" />
 
+<img width="577" height="456" alt="Screenshot 2026-12-08 064317" src="https://github.com/user-attachments/assets/cf038873-dd06-47d1-a227-ec5959ee6773" />
 
